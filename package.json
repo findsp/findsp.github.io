@@ -1,0 +1,33 @@
+{
+  "name": "findsp-github-io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview"
+  },
+  "dependencies": {
+    "@nuxt/content": "^3.11.2",
+    "@nuxt/hints": "^1.0.0-alpha.6",
+    "@nuxt/image": "^2.0.0",
+    "@nuxt/scripts": "^0.13.2",
+    "@nuxt/test-utils": "^4.0.0",
+    "@nuxt/ui": "^4.4.0",
+    "@nuxthub/core": "^0.10.6",
+    "@nuxtjs/algolia": "^1.11.2",
+    "@nuxtjs/google-fonts": "^3.2.0",
+    "@nuxtjs/html-validator": "^2.1.0",
+    "@nuxtjs/prismic": "^5.2.0",
+    "@nuxtjs/sanity": "^2.2.0",
+    "@nuxtjs/seo": "^3.4.0",
+    "@nuxtjs/shopify": "^0.3.14",
+    "@shopware/nuxt-module": "^1.4.0",
+    "@sidebase/nuxt-auth": "^1.2.0",
+    "better-sqlite3": "^12.6.2",
+    "nuxt": "^4.3.1",
+    "nuxt-api-party": "^3.4.2",
+    "nuxt-paypal": "^0.0.1-beta"
+  }
+}
